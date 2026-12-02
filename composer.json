@@ -34,8 +34,8 @@
         "league/oauth2-client": "^2.6"
     },
     "require-dev": {
-        "orchestra/testbench": "^5.0|^6.23|^7.0",
-        "phpunit/phpunit": "^9.5.10"
+        "orchestra/testbench": "^10.0|^11.0",
+        "phpunit/phpunit": "^11.5.3|^12.0|^13.0"
     },
     "scripts": {
         "test": "vendor/bin/phpunit --colors=always",
